@@ -90,24 +90,21 @@
             built with <span id="highlight">React</span> and <span id="highlight">TypeScript</span>, utilizing Jotai for
             reactive state management to handle synchronized city selections and real-time weather updates. The 3D globe
             is rendered using <span id="highlight">Three.js</span>, leveraging custom shaders to handle atmospheric
-            effects and surface rendering. To manage the data pipeline, an
-            <span id="highlight">Express.js</span> backend acts as a proxy layer for the OpenWeather API, handling
-            request routing and data normalization. The application delivers comprehensive metrics—including wind,
-            humidity, and visibility—presented through a combination of visual cards and structured data tables for
-            hourly and daily forecasts.
+            effects and surface rendering. The backend is powered by <span id="highlight">Hono.js</span> and
+            <span id="highlight">Cloudflare Workers</span>, utilizing <spam id="highlight">Cloudflare KV</spam> as a
+            caching and routing layer for the OpenWeatherAPI. Users can perform city-specific searches to view real-time
+            conditions—including temperature, humidity, wind speed, and visibility—while also accessing structured
+            hourly and daily forecasts presented through a series of modular cards and data tables.
           </p>
         </div>
 
         <div class="project-footer">
-          <p class="project-note">
-            This project is hosted on Render's free tier. Please allow up to 60 seconds for the initial "cold start" as
-            the server spins up on your first visit.
-          </p>
           <div class="project-tags">
             <p>Typescript</p>
             <p>React</p>
             <p>Three.js</p>
-            <p>Express.js</p>
+            <p>Hono.js</p>
+            <p>Cloudflare</p>
           </div>
           <div class="project-links">
             <a
@@ -123,7 +120,7 @@
               class="button"
               data-size="small"
               data-color="secondary"
-              href="https://weather-sphere-ztzl.onrender.com"
+              href="https://weathersphere.jpopovic.dev/"
               target="_blank"
               rel="noopener noreferrer"
             >
