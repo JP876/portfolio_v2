@@ -6,12 +6,14 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "pnpm exec wrangler deploy"
   },
   "devDependencies": {
     "prettier": "^3.8.4",
     "typescript": "~7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.3.8",
+    "wrangler": "^4.176.0"
   },
   "dependencies": {
     "gsap": "^3.15.0"
