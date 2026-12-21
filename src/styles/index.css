@@ -614,7 +614,7 @@
     align-items: center;
     padding-block: var(--sizing-sm);
     font-size: var(--font-size-heading-regular);
-    height: min(10rem, 40vw);
+    height: min(16rem, 48vw);
     position: relative;
 
     &:before {

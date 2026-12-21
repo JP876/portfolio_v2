@@ -72,6 +72,13 @@
                 src="/projects/weather_sphere_4.webp"
               />
             </div>
+            <div class="carousel-slide">
+              <img
+                loading="lazy"
+                alt="WeatherSphere Chat Interface: A modal window showing a local AI model providing a detailed multi-day weather forecast for London."
+                src="/projects/weather_sphere_5.webp"
+              />
+            </div>
           </div>
 
           <nav class="carousel-nav">
@@ -92,9 +99,13 @@
             is rendered using <span id="highlight">Three.js</span>, leveraging custom shaders to handle atmospheric
             effects and surface rendering. The backend is powered by <span id="highlight">Hono.js</span> and
             <span id="highlight">Cloudflare Workers</span>, utilizing <spam id="highlight">Cloudflare KV</spam> as a
-            caching and routing layer for the OpenWeatherAPI. Users can perform city-specific searches to view real-time
-            conditions—including temperature, humidity, wind speed, and visibility—while also accessing structured
-            hourly and daily forecasts presented through a series of modular cards and data tables.
+            caching and routing layer for the OpenWeatherAPI. The application also integrates a local AI chat component,
+            which allows users to download and run models directly on their device via the
+            <span id="highlight">LiteRT-LM Web API</span>. This component utilizes the Origin Private File System (OPFS)
+            for persistent model storage and high-performance data access. Users can perform city-specific searches to
+            view real-time conditions—including temperature, humidity, wind speed, and visibility—while accessing
+            structured hourly and daily forecasts and interacting with the local AI for weather-specific or general
+            inquiries.
           </p>
         </div>
 
@@ -103,6 +114,7 @@
             <p>Typescript</p>
             <p>React</p>
             <p>Three.js</p>
+            <p>LiteRT-LM</p>
             <p>Hono.js</p>
             <p>Cloudflare</p>
           </div>
